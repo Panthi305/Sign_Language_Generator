@@ -1,0 +1,38 @@
+# ===========================
+# Python Cache & Bytecode
+# ===========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===========================
+# Virtual Environment
+# ===========================
+venv/
+env/
+*.venv/
+
+# ===========================
+# PyInstaller Build Files
+# ===========================
+build/
+dist/
+*.spec
+
+# ===========================
+# OS / Editor Files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Logs / Temp
+# ===========================
+*.log
+
+# ===========================
+# Your Custom Ignores
+# ===========================
+# Ignore the generated EXE file(s)
+dist/*.exe

@@ -1,0 +1,15 @@
+a:8
+hello:12
+b:3
+panthi:9
+milonee:3
+history:1
+nice:1
+welcome:1
+thank you very much:4
+hello deaf:2
+hello man:1
+i am hearing indian language:6
+hello woman:6
+nancy:1
+hello, how are you:1
